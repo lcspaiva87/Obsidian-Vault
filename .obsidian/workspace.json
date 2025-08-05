@@ -11,10 +11,14 @@
             "id": "0760dd205de4d260",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Drawing 2025-07-31 17.43.52.excalidraw.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Drawing 2025-07-31 17.43.52.excalidraw"
             }
           }
         ]
@@ -161,6 +165,10 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "0760dd205de4d260",
-  "lastOpenFiles": []
+  "active": "0d8dc8212fb1642c",
+  "lastOpenFiles": [
+    "Excalidraw/Drawing 2025-08-04 22.02.45.excalidraw.md",
+    "Excalidraw/nextJS.md",
+    "Excalidraw"
+  ]
 }
